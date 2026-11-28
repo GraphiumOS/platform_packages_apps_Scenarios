@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    android:background="@drawable/bg_item_ripple"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <!-- Top Row Header: Category/Active Badge & CheckBox/Delete Icon -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/cb_select"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:clickable="false"
+            android:focusable="false"
+            android:visibility="gone"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/tv_active_badge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_badge_then"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="3dp"
+            android:text="ACTIVE"
+            android:textColor="@color/badge_then_text"
+            android:textSize="10sp"
+            android:textStyle="bold" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <ImageView
+            android:id="@+id/id_remove"
+            android:layout_width="28dp"
+            android:layout_height="28dp"
+            android:background="@drawable/bg_remove_button"
+            android:contentDescription="Remove scenario"
+            android:padding="6dp"
+            app:srcCompat="@drawable/baseline_remove_24" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/id_trigger_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:textColor="@color/text_primary"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        tools:text="Night Mode Automation" />
+
+    <TextView
+        android:id="@+id/id_trigger_subtitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textColor="@color/text_secondary"
+        android:textSize="12sp"
+        tools:text="IF: Dark Mode ➔ THEN: Brightness 25%" />
+
+</LinearLayout>
